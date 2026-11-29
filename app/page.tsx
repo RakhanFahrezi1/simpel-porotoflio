@@ -192,7 +192,7 @@ export default function Home() {
               <p className="text-base sm:text-lg text-foreground/85 max-w-3xl mx-auto leading-relaxed">
                 Lulusan S1 Sistem Informasi (Universitas Mercu Buana) bersertifikasi BNSP dengan
                 spesialisasi Business Intelligence dan Operational Analytics. Berpengalaman membangun
-                dashboard monitoring layanan internet di PT Integrasi Jaringan Ekosistem (WEAVE)
+                dashboard monitoring layanan internet WI-FI Starlite di PT Integrasi Jaringan Ekosistem (WEAVE)
                 menggunakan Metabase. Mengelola Data Operasional dan efisiensi biaya Bisnis F&B Uih
                 Ka Imah. Terbiasa mengolah data menggunakan SQL, Python, Excel, Power BI, Looker Studio,
                 dan Tableau untuk menghasilkan insight bisnis yang terukur.
