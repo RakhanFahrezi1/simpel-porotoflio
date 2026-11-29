@@ -147,6 +147,49 @@ const projectsData: ProjectItem[] = [
     href: "/projects/ai-insight-assistant",
   },
   {
+    id: 13,
+    title: "Simulasi Kelayakan Pembiayaan, SQL Ledger & BRD Blueprint",
+    category: "Analytics & Research",
+    role: "Product Development / BI Analyst • Banking & Credit Case Study",
+    period: "2026 • Next.js, SQL & BRD",
+    image: "/images/projects/DBR.png",
+    href: "/projects/financing-workbench",
+    shortDescription:
+      "Workbench interaktif untuk simulasi angsuran & rasio DBR nasabah, evaluasi aturan bisnis pembiayaan, inspeksi kueri SQL dinamis, serta blueprint spesifikasi BRD.",
+    description:
+      "Membangun workbench interaktif berbasis Next.js yang menggabungkan kalkulator simulasi pembiayaan (Murabahah & Anuitas), mesin evaluasi aturan bisnis (DP minimum, batas tenor segmen, dan rasio DBR), live SQL query inspector, serta tab spesifikasi BRD pengembangan produk.",
+    businessContext:
+      "Proses pra-skrining kelayakan pembiayaan dan penyelarasan aturan bisnis antara tim produk, analisis risiko, dan pengembangan IT memerlukan simulasi transparan serta dokumentasi alur yang terstruktur.",
+    technicalAction:
+      "Merancang simulator kelayakan real-time dengan preset skenario nasabah, evaluasi aturan DBR & segmen, penyimpanan skenario ke tabel portofolio, kueri SQL dinamis (CASE WHEN & agregasi), serta alur interaktif BRD di Next.js.",
+    businessImpact:
+      "Membantu menguji batas kelayakan cicilan/DBR secara cepat, memperjelas kueri SQL verifikasi data, dan menunjukkan alur penerjemahan kebutuhan bisnis ke spesifikasi sistem.",
+    dataSource:
+      "Parameter simulasi pembiayaan (harga aset/plafon, DP, tenor, margin/bunga, penghasilan bersih, cicilan eksisting) serta dataset sampel portofolio pengajuan.",
+    keyKpis: [
+      "Estimasi Angsuran Bulanan & Total Margin/Bunga",
+      "Debt Burden Ratio (DBR %) vs Batas Kebijakan",
+      "Status Keputusan (APPROVED / REVIEW / REJECTED)",
+      "Approval Rate & Rata-Rata DBR Portofolio",
+    ],
+    keyInsights: [
+      "Kombinasi rasio DBR dan batas uang muka (DP) menentukan apakah pengajuan langsung layak, masuk manual review, atau ditolak.",
+      "Menampilkan kueri SQL berdampingan dengan status keputusan memudahkan audit logika aturan bisnis dan pelaporan KPI.",
+      "Menyusun alur proses end-to-end dari simulasi hingga monitoring pasca-rilis membantu menyelaraskan ekspektasi tim produk dan IT.",
+    ],
+    businessRecommendations: [
+      "Terapkan ambang batas DBR bertingkat (zona aman, zona review dengan verifikasi tambahan, dan batas maksimum) agar keputusan lebih terukur.",
+      "Pantau rasio pengajuan yang masuk tahap review dan rata-rata DBR portofolio secara berkala untuk evaluasi kebijakan produk.",
+      "Gunakan spesifikasi alur dan aturan bisnis yang terdokumentasi sebagai acuan validasi sebelum pengembangan fitur lanjutan.",
+    ],
+    highlights: [
+      "Dampak Bisnis: Menguji kelayakan DBR & cicilan secara real-time serta menyelaraskan aturan pembiayaan dengan monitoring KPI.",
+      "Aksi Teknis: Simulator aturan bisnis + live SQL query & tabel portofolio + tab interaktif BRD di Next.js.",
+    ],
+    technologies: ["Next.js", "TypeScript", "SQL", "BRD & Business Rules", "Credit Analytics"],
+    featured: true,
+  },
+  {
     id: 3,
     title: "Analisis Profit & Segmentasi Pelanggan RFM Menggunakan SQL dan Python",
     category: "Analytics & Research",
